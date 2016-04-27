@@ -13,3 +13,21 @@
 1.  Switch back to development to avoid accidentally committing to master: `$ git checkout development`
 
 See also [a successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/).
+
+## Build
+
+Run release build & tests:
+
+    $ npm run build
+
+Run debug build & tests:
+
+    $ npm run build:dev
+
+## Maintenance
+
+Upgrade dependencies:
+
+    $ npm install -g npm-check-updates
+    $ ncu  # to view available upgrades
+    $ ncu  # to upgrade
